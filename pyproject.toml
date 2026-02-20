@@ -1,0 +1,6 @@
+[project]
+name = "quality-inspection-vision"
+version = "1.0.0"
+description = "Computer vision system for manufacturing defect detection"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0.0", "torchvision>=0.15.0", "opencv-python>=4.7.0", "numpy>=1.24.0"]
